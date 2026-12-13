@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: "Replication Package: Financial Dollarization in Emerging Markets: An Insurance Arrangement"
+message: >-
+  If you use this software or replication code in your research, please cite
+  the published International Economic Review article below.
+type: software
+authors:
+  - given-names: "Husnu C."
+    family-names: "Dalgic"
+    affiliation: "Department of Economics, University of Mannheim"
+    email: "dalgic@uni-mannheim.de"
+repository-code: "https://github.com/HusCDal/financial-dollarization-ier-2024"
+license: MIT
+version: "1.0.0"
+date-released: "2024-08-01"
+keywords:
+  - financial dollarization
+  - emerging markets
+  - currency mismatch
+  - insurance arrangement
+  - financial frictions
+  - small open economy
+  - DSGE
+  - Dynare
+  - MATLAB
+preferred-citation:
+  type: article
+  title: "Financial Dollarization in Emerging Markets: An Insurance Arrangement"
+  authors:
+    - given-names: "Husnu C."
+      family-names: "Dalgic"
+      affiliation: "Department of Economics, University of Mannheim"
+      email: "dalgic@uni-mannheim.de"
+  journal: "International Economic Review"
+  year: 2024
+  volume: 65
+  issue: 3
+  start: 1189
+  end: 1219
+  doi: "10.1111/iere.12686"

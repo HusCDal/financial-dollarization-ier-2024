@@ -1,0 +1,47 @@
+# Legacy archive & pre-refactor benchmark (never commit to GitHub)
+_legacy/
+
+# Isolated Dynare build artifacts & caches (preserve directory skeleton)
+build/*
+!build/.gitkeep
+
+# Generated tables & figures (preserve directory skeletons)
+output/tables/*
+!output/tables/.gitkeep
+output/figures/*
+!output/figures/.gitkeep
+
+# Dynare auto-generated artifacts if accidentally run outside build/
++simple_model/
+simple_model/
+*_results.mat
+*_dynamic.m
+*_static.m
+*_set_auxiliary_variables.m
+*.log
+*.jnl
+
+# Large binary / raw data files
+*.mat
+*.dta
+*.sav
+*.zip
+*.tar.gz
+*.7z
+
+# MATLAB & editor temporary files
+*.asv
+*.m~
+*.lyx~
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexmaca64
+matlab_crash_dump.*
+
+# OS & IDE clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
